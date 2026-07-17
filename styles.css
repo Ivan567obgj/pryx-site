@@ -14,6 +14,8 @@
   --font-display: "Bebas Neue", sans-serif;
   --font-mono:    "Space Mono", monospace;
   --font-body:    "Barlow", sans-serif;
+
+  color-scheme: dark;
 }
 
 /* ---------- Reset / base ---------- */
@@ -373,9 +375,30 @@ a {
   padding: 4rem 1.5rem 3rem;
   display: flex;
   flex-direction: column;
+  gap: 2.5rem;
+}
+
+.footer__top,
+.footer__bottom {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
   align-items: center;
   gap: 2rem;
   text-align: center;
+}
+
+/* Desktop: symbol left, links right; meta left, copyright right */
+@media (min-width: 720px) {
+  .footer__top,
+  .footer__bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+    gap: 1.5rem;
+  }
 }
 
 .symbol--footer {
