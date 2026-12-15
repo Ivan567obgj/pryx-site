@@ -13,8 +13,10 @@
   <meta property="og:image" content="/og-image.jpg">
   <meta property="og:type" content="website">
 
+  <meta name="theme-color" content="#080808">
+
   <!-- Favicon: inline SVG symbol (X + diamond void) on Void background -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23080808'/%3E%3Cg stroke='%23F2EFE9' stroke-width='7' stroke-linecap='square'%3E%3Cline x1='22' y1='22' x2='41' y2='41'/%3E%3Cline x1='78' y1='22' x2='59' y2='41'/%3E%3Cline x1='22' y1='78' x2='41' y2='59'/%3E%3Cline x1='78' y1='78' x2='59' y2='59'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23080808'/%3E%3Cg stroke='%23F2EFE9' stroke-linecap='square' fill='none'%3E%3Cg stroke-width='9'%3E%3Cline x1='20' y1='20' x2='37' y2='37'/%3E%3Cline x1='80' y1='20' x2='63' y2='37'/%3E%3Cline x1='20' y1='80' x2='37' y2='63'/%3E%3Cline x1='80' y1='80' x2='63' y2='63'/%3E%3C/g%3E%3Cpath d='M50 34 L66 50 L50 66 L34 50 Z' stroke-width='6'/%3E%3C/g%3E%3C/svg%3E">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,11 +37,14 @@
 
       <!-- Symbol: X with diamond void -->
       <svg class="symbol symbol--hero" viewBox="0 0 100 100" role="img" aria-label="PRYX symbol — X mark with diamond void">
-        <g stroke="currentColor" stroke-width="6" stroke-linecap="square" fill="none">
-          <line x1="20" y1="20" x2="41" y2="41"/>
-          <line x1="80" y1="20" x2="59" y2="41"/>
-          <line x1="20" y1="80" x2="41" y2="59"/>
-          <line x1="80" y1="80" x2="59" y2="59"/>
+        <g stroke="currentColor" stroke-linecap="square" fill="none">
+          <g stroke-width="5">
+            <line x1="22" y1="22" x2="39" y2="39"/>
+            <line x1="78" y1="22" x2="61" y2="39"/>
+            <line x1="22" y1="78" x2="39" y2="61"/>
+            <line x1="78" y1="78" x2="61" y2="61"/>
+          </g>
+          <path d="M50 36 L64 50 L50 64 L36 50 Z" stroke-width="2"/>
         </g>
       </svg>
 
@@ -73,11 +78,14 @@
         <article class="card">
           <div class="card__mark" aria-hidden="true">
             <svg class="symbol symbol--card" viewBox="0 0 100 100">
-              <g stroke="currentColor" stroke-width="6" stroke-linecap="square" fill="none">
-                <line x1="20" y1="20" x2="41" y2="41"/>
-                <line x1="80" y1="20" x2="59" y2="41"/>
-                <line x1="20" y1="80" x2="41" y2="59"/>
-                <line x1="80" y1="80" x2="59" y2="59"/>
+              <g stroke="currentColor" stroke-linecap="square" fill="none">
+                <g stroke-width="5">
+                  <line x1="22" y1="22" x2="39" y2="39"/>
+                  <line x1="78" y1="22" x2="61" y2="39"/>
+                  <line x1="22" y1="78" x2="39" y2="61"/>
+                  <line x1="78" y1="78" x2="61" y2="61"/>
+                </g>
+                <path d="M50 36 L64 50 L50 64 L36 50 Z" stroke-width="2"/>
               </g>
             </svg>
           </div>
@@ -128,23 +136,30 @@
 
   <!-- ============ SECTION 5 · FOOTER ============ -->
   <footer class="footer">
-    <svg class="symbol symbol--footer" viewBox="0 0 100 100" role="img" aria-label="PRYX symbol">
-      <g stroke="currentColor" stroke-width="7" stroke-linecap="square" fill="none">
-        <line x1="20" y1="20" x2="41" y2="41"/>
-        <line x1="80" y1="20" x2="59" y2="41"/>
-        <line x1="20" y1="80" x2="41" y2="59"/>
-        <line x1="80" y1="80" x2="59" y2="59"/>
-      </g>
-    </svg>
+    <div class="footer__top">
+      <svg class="symbol symbol--footer" viewBox="0 0 100 100" role="img" aria-label="PRYX symbol">
+        <g stroke="currentColor" stroke-linecap="square" fill="none">
+          <g stroke-width="6">
+            <line x1="22" y1="22" x2="39" y2="39"/>
+            <line x1="78" y1="22" x2="61" y2="39"/>
+            <line x1="22" y1="78" x2="39" y2="61"/>
+            <line x1="78" y1="78" x2="61" y2="61"/>
+          </g>
+          <path d="M50 36 L64 50 L50 64 L36 50 Z" stroke-width="3"/>
+        </g>
+      </svg>
 
-    <nav class="footer__links" aria-label="Social media">
-      <!-- TODO: вставь реальные ссылки -->
-      <a href="#" rel="noopener">INSTAGRAM — @pryx</a>
-      <a href="#" rel="noopener">TIKTOK — @pryx</a>
-    </nav>
+      <nav class="footer__links" aria-label="Social media">
+        <!-- TODO: вставь реальные ссылки -->
+        <a href="#" rel="noopener">INSTAGRAM — @pryx</a>
+        <a href="#" rel="noopener">TIKTOK — @pryx</a>
+      </nav>
+    </div>
 
-    <p class="footer__meta">PRYX STUDIO — INDEPENDENT LABEL · POLAND / EASTERN EUROPE</p>
-    <p class="footer__copy">© 2026 PRYX</p>
+    <div class="footer__bottom">
+      <p class="footer__meta">PRYX STUDIO — INDEPENDENT LABEL · POLAND / EASTERN EUROPE</p>
+      <p class="footer__copy">© 2026 PRYX</p>
+    </div>
   </footer>
 
   <script src="script.js"></script>
