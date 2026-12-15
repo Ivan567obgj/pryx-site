@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — PRYX</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#080808">
+
+  <!-- Favicon: inline SVG symbol (X + diamond void) on Void background -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23080808'/%3E%3Cg stroke='%23F2EFE9' stroke-linecap='square' fill='none'%3E%3Cg stroke-width='9'%3E%3Cline x1='20' y1='20' x2='37' y2='37'/%3E%3Cline x1='80' y1='20' x2='63' y2='37'/%3E%3Cline x1='20' y1='80' x2='37' y2='63'/%3E%3Cline x1='80' y1='80' x2='63' y2='63'/%3E%3C/g%3E%3Cpath d='M50 34 L66 50 L50 66 L34 50 Z' stroke-width='6'/%3E%3C/g%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300&family=Bebas+Neue&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Absolute path so the page also works on unknown nested URLs -->
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+  <main class="hero">
+    <p class="hero__eyebrow">ERROR 404 · NOT FOUND</p>
+
+    <div class="hero__mark">
+      <span class="crosshair crosshair--top" aria-hidden="true"></span>
+
+      <svg class="symbol symbol--hero" viewBox="0 0 100 100" role="img" aria-label="PRYX symbol — X mark with diamond void">
+        <g stroke="currentColor" stroke-linecap="square" fill="none">
+          <g stroke-width="5">
+            <line x1="22" y1="22" x2="39" y2="39"/>
+            <line x1="78" y1="22" x2="61" y2="39"/>
+            <line x1="22" y1="78" x2="39" y2="61"/>
+            <line x1="78" y1="78" x2="61" y2="61"/>
+          </g>
+          <path d="M50 36 L64 50 L50 64 L36 50 Z" stroke-width="2"/>
+        </g>
+      </svg>
+
+      <span class="crosshair crosshair--bottom" aria-hidden="true"></span>
+    </div>
+
+    <h1 class="hero__title">NOTHING HERE.</h1>
+    <p class="hero__sub">This page does not exist. Not yet, or not at all.</p>
+
+    <a class="scroll-hint" href="/">RETURN</a>
+  </main>
+
+</body>
+</html>
