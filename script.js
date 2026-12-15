@@ -30,8 +30,8 @@
 
 /* ---------- 2. Waitlist form ---------- */
 
-// TODO: замени на реальный эндпоинт формы (например Formspree, ConvertKit, Getform)
-const WAITLIST_ENDPOINT = "https://formspree.io/f/REPLACE_ME";
+// Formspree form "PRYX waitlist" — submissions arrive by email and in the Formspree dashboard.
+const WAITLIST_ENDPOINT = "https://formspree.io/f/xeakkwaj";
 
 (function () {
   const form = document.getElementById("waitlist-form");
